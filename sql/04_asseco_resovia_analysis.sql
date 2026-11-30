@@ -186,7 +186,7 @@ ORDER BY
     points_rank;
 
 
--- 10. Player performance comparison by position
+-- 11. Player performance comparison by position
 WITH total AS
 	(
 		SELECT p.player_name, p.position,
@@ -210,7 +210,7 @@ FROM total
 ORDER BY position, points_rank;
 
 
---11. Resovia vs Tauron Liga 
+--12. Resovia vs league competitions 
 WITH tauron_liga AS
 	(
 		SELECT p.position, (SUM(pms.attack_efficiency_pct*pms.attack_total)/NULLIF(SUM(pms.attack_total),0)) AS weighted_attack_efficiency_pct_TAURON,
